@@ -140,6 +140,8 @@ nav.main a[aria-current]{background:var(--sch-soft);color:var(--sch)}
 .eyebrow{font-family:var(--ff-ui);font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--accent);margin-bottom:10px}
 .hero h1{font-size:clamp(30px,5.6vw,50px);letter-spacing:-.02em}
 .hero .lede{font-size:clamp(16.5px,2.2vw,19.5px);color:var(--ink-2);margin-top:14px;max-width:38em}
+.hero .about-note{font-size:clamp(14.5px,1.7vw,16px);line-height:1.65;color:var(--ink-2);margin-top:14px;max-width:40em;padding:11px 15px;background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--sch);border-radius:10px}
+.hero .about-note a{color:var(--sch);font-weight:600}
 .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:9px 14px;min-width:92px}
 .stat b{display:block;font-family:var(--ff-ui);font-weight:700;font-size:22px;font-variant-numeric:tabular-nums;line-height:1.1}
@@ -471,6 +473,7 @@ function viewHome(){
     '<div class="eyebrow">מנגנוני לגו טכניק · הוראות בנייה חינם</div>'+
     '<h1>כל מנגנון שתצטרכו לרובוט — מוסבר, מצויר ומוכן לבנייה</h1>'+
     '<p class="lede">אוסף של '+MODELS.length+' מנגנוני גלגלי שיניים ודגמי משימות, עם תמונה של כל דגם, הסבר מה הוא עושה, הוראות בנייה להורדה וקובץ תלת־ממד שאפשר לפתוח ולשנות.</p>'+
+    '<p class="about-note">ריכזנו כאן מידע מעולה שהכינו נבחרות מדהימות בארץ ובעולם, והשתדלנו לתרגם ולהתאים אותו לתלמידי כיתות ה׳–ו׳ בבית ספרנו. גם אתם מוזמנים ליהנות איתנו מהתוכן האיכותי! בכל מקום באתר צירפנו <a href="#thanks">קרדיטים ותודות</a> לבעלי התוכן.</p>'+
     '<div class="stats">'+
       '<div class="stat"><b>'+MODELS.length+'</b><span>דגמים</span></div>'+
       '<div class="stat"><b>'+Object.keys(CATS).length+'</b><span>קטגוריות</span></div>'+
