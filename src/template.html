@@ -76,7 +76,7 @@ button{font:inherit;color:inherit}
 /* הסרגל הראשי */
 .top .wrap.mainbar{display:flex;align-items:center;gap:14px;padding-block:10px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:0 0 auto}
-.brand .mark{width:40px;height:40px;flex:0 0 auto}
+.brand .mark{width:44px;height:44px;flex:0 0 auto;object-fit:contain}
 .brand b{font-family:var(--ff-display);font-size:19.5px;font-weight:400;letter-spacing:-.01em;white-space:nowrap;color:var(--sch)}
 .brand span{display:block;font-family:var(--ff-ui);font-size:11px;color:var(--ink-3);letter-spacing:.04em}
 .teamname{font-family:var(--ff-ui);font-size:12.5px;font-weight:700;color:#6B4E00;background:var(--sch-gold);
@@ -138,6 +138,9 @@ nav.main a[aria-current]{background:var(--sch-soft);color:var(--sch)}
 .stat span{font-size:13px;color:var(--ink-2)}
 .hero-art{display:grid;place-items:center;min-height:200px}
 .hero-art svg{width:100%;max-width:320px;height:auto}
+.hero-art .team-logo{width:100%;max-width:300px;height:auto;animation:hog-float 5s ease-in-out infinite}
+@keyframes hog-float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-8px) rotate(1.5deg)}}
+@media (prefers-reduced-motion: reduce){.hero-art .team-logo{animation:none}}
 
 /* ---------- sections ---------- */
 section{padding-block:clamp(30px,5vw,52px)}
@@ -329,14 +332,7 @@ footer a{color:var(--ink-2)}
   <div class="stickybar">
   <div class="wrap mainbar">
     <a class="brand" href="#home">
-      <svg class="mark" viewBox="0 0 44 44" aria-hidden="true">
-        <circle cx="18" cy="17" r="13.2" fill="none" stroke="var(--sch)" stroke-width="4.2" stroke-dasharray="3.14 3.14"></circle>
-        <circle cx="18" cy="17" r="11.5" fill="var(--sch)"></circle>
-        <circle cx="18" cy="17" r="3.6" fill="var(--surface)"></circle>
-        <circle cx="33" cy="31" r="8" fill="none" stroke="var(--sch-gold)" stroke-width="3.4" stroke-dasharray="2.75 2.75"></circle>
-        <circle cx="33" cy="31" r="6.6" fill="var(--sch-gold)"></circle>
-        <circle cx="33" cy="31" r="2.3" fill="var(--surface)"></circle>
-      </svg>
+      <img class="mark" src="img/brand/team-128.webp" alt="לוגו נבחרת הקיפודיעים" width="44" height="44">
       <span><b>גלגלי שיניים ודגמים</b><span>נבחרת הרובוטיקה</span></span>
     </a>
     <span class="teamname" id="teamname" hidden></span>
@@ -382,11 +378,11 @@ footer a{color:var(--ink-2)}
 /* ===== שם הנבחרת =====
    כשייקבע שם לנבחרת — לכתוב אותו כאן בין הגרשיים, להריץ node src/build.js ולדחוף.
    הוא יופיע כתגית זהב בבאנר, ליד שם האתר. כל עוד זה ריק — שום דבר לא מוצג. */
-var TEAM = '';
+var TEAM = 'הקיפודיעים';
 
 /* ===== שאלון בחירת השם =====
    הרצועה בראש עמוד הבית מופיעה כל עוד יש כאן כתובת. לסיום ההצבעה — למחוק את הכתובת. */
-var POLL = 'https://docs.google.com/forms/d/e/1FAIpQLSdY4wFF8OZx673C0dd0cG4j8CNodKN0BHsJ8UHuOnE3Ukf86w/viewform';
+var POLL = '';
 
 /* ===== טופס יצירת הקשר =====
    מפתח הגישה של Web3Forms. הכתובת שאליה ההודעות נשלחות שמורה אצלם ולא מופיעה
@@ -469,7 +465,7 @@ function viewHome(){
       '<div class="stat"><b>'+Object.keys(CATS).length+'</b><span>קטגוריות</span></div>'+
       '<div class="stat"><b>חינם</b><span>הכול להורדה</span></div>'+
     '</div></div>'+
-    '<div class="hero-art">'+gearPair(24,12,'var(--c-angle)','var(--accent)')+'</div>'+
+    '<div class="hero-art"><img class="team-logo" src="img/brand/team.webp" alt="הלוגו של נבחרת הקיפודיעים: קיפוד עם קוצי אש שמחזיק רובוט" width="300" height="300"></div>'+
     '</div></div></div>'+
 
     '<section><div class="wrap">'+
