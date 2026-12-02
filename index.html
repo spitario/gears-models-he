@@ -143,8 +143,8 @@ nav.main a[aria-current]{background:var(--sch-soft);color:var(--sch)}
   .orgbar .wrap{padding-block:6px}
   .top .wrap.mainbar{gap:10px;row-gap:9px}
   .brand{flex:1 1 auto;min-width:0}
-  .themebtn{order:1}
-  .searchbox{order:2;flex:1 1 100%;max-width:none}
+  .themebtn{order:2}
+  .searchbox{order:2;flex:1 1 0;max-width:none}
   nav.main{order:3;width:100%;margin-inline-start:0;flex-wrap:nowrap;overflow-x:auto;
     scrollbar-width:none;-webkit-overflow-scrolling:touch;
     -webkit-mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
@@ -154,6 +154,14 @@ nav.main a[aria-current]{background:var(--sch-soft);color:var(--sch)}
   .teamname{order:1}
 }
 
+/* ---------- כותרת האתר: במרכז, מעל הסרגל הדביק ---------- */
+.titleband{background:var(--surface);border-bottom:1px solid var(--line)}
+.titleband .wrap{display:flex;justify-content:center;padding-block:clamp(14px,2.6vw,24px)}
+.titleband .brand{gap:clamp(10px,1.8vw,18px);flex:0 1 auto;min-width:0}
+.titleband .brand .mark{width:clamp(52px,7vw,72px);height:auto}
+.titleband .brand > span{text-align:center}
+.titleband .brand b{font-size:clamp(22px,4.2vw,38px);white-space:normal;line-height:1.15}
+.titleband .brand b + span{font-size:clamp(12.5px,1.7vw,16px);letter-spacing:0;margin-top:4px;color:var(--ink-2)}
 /* ---------- hero ---------- */
 .hero{background:var(--bg-band);border-bottom:1px solid var(--line);overflow:hidden;position:relative}
 .hero .wrap{padding-block:clamp(28px,6vw,56px);position:relative;z-index:1}
@@ -360,13 +368,16 @@ footer a{color:var(--ink-2)}
       <p><b>בית ספר מודיעים · נחלים</b><span>מועצה אזורית חבל מודיעין</span></p>
     </div>
   </div>
+  <div class="titleband">
+    <div class="wrap">
+      <a class="brand" href="#home">
+        <img class="mark" src="img/brand/team-128.webp" alt="לוגו נבחרת הקיפודיעים" width="72" height="72">
+        <span><b>אתר הרובוטיקה של הקיפודיעים</b><span>נבחרת הרובוטיקה של בית ספר ״מודיעים״ נחלים</span></span>
+      </a>
+    </div>
+  </div>
   <div class="stickybar">
   <div class="wrap mainbar">
-    <a class="brand" href="#home">
-      <img class="mark" src="img/brand/team-128.webp" alt="לוגו נבחרת הקיפודיעים" width="44" height="44">
-      <span><b>גלגלי שיניים ודגמים</b><span>נבחרת הרובוטיקה</span></span>
-    </a>
-    <span class="teamname" id="teamname" hidden></span>
     <nav class="main" id="nav">
       <a href="#home">בית</a>
       <a href="#strategy">אסטרטגיה</a>
