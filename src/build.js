@@ -108,7 +108,7 @@ const out = '<!doctype html>\n<html lang="he" dir="rtl">\n<head>\n<meta charset=
   + '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
   + og + '\n'
   + '<link rel="canonical" href="' + BASE + '">\n'
-  + '<link rel="icon" type="image/webp" href="img/brand/team-128.webp">\n'
+  + '<link rel="icon" type="image/png" href="img/brand/team-128.png">\n'
   + '<link rel="apple-touch-icon" href="img/brand/team-180.png">\n'
   + reset + '\n'
   + head.replace('<title>גלגלי שיניים ודגמים</title>', '<title>' + SHARE.title + '</title>')
